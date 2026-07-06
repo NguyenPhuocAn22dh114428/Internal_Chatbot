@@ -1,0 +1,38 @@
+# Bí mật
+.env
+*.env.local
+*.env.production
+
+# Vector DB
+db/
+chroma.sqlite3
+
+# Tài liệu nội bộ
+docs/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+logs/
